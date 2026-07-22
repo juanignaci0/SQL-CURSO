@@ -1,0 +1,5 @@
+CREATE DATABASE CursoSQL;
+GO
+
+USE CursoSQL;
+GO
